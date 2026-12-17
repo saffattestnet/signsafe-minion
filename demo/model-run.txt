@@ -1,0 +1,18 @@
+provider failed: Turn execution timed out after 90.00 seconds.
+
+Deterministic brief:
+# SignSafe brief
+Site: claim-free-airdrop.example  Chain: Base mainnet  Action: approve
+Risk score: 100/100
+Verdict: STOP - do not sign
+
+Findings:
+- [HIGH] approve grants spending rights, it is not a login
+- [HIGH] unlimited allowance: spender can drain the token later
+- [MEDIUM] spender contract is not on your known list
+- [MEDIUM] domain uses lure words: claim, airdrop, free
+- [MEDIUM] mainnet value at risk on base mainnet
+- [HIGH] you expected 'login' but wallet asks 'approve'
+
+Safe next steps: verify domain from official link, prefer exact-amount approval,
+use a burner wallet for new sites, never enter seed phrase anywhere.
